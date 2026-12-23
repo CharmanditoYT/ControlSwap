@@ -1,0 +1,12 @@
+name: ControlSwap
+version: 1.0.0
+main: relevo.ControlSwap
+api-version: '1.16'
+commands:
+  controlswap:
+    description: Equipos que comparten un cuerpo
+    aliases: [cs]
+    usage: /controlswap <create|addplayer|removeplayer|order|start|stop|period|blindness|bench|list|inv>
+permissions:
+  controlswap.admin:
+    default: op
